@@ -1,2 +1,2 @@
 # python
-I Just Learned python and This is what I learned
+I just started learning Python, and here's what I've learned so far.
